@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="District Automation Suite" verbose="1" parallel="none">
+
+  <!-- Suite-level listeners: SuiteListener flushes the TestNG ExtentReport once
+       after all tests are done; TestListenerNG handles per-test screenshots. -->
+  <listeners>
+    <listener class-name="org.district.testng.SuiteListener"/>
+  </listeners>
+
+  <!-- All three TCs share one browser session: open once, city selected once, quit once. -->
+  <test name="All Tests">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="org.district.testng.SportsEventsTest"/>
+      <class name="org.district.testng.MovieLanguagesTest"/>
+      <class name="org.district.cucumber.runners.CucumberRunner"/>
+    </classes>
+  </test>
+
+</suite>

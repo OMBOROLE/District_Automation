@@ -1,0 +1,44 @@
+2026-05-07 23:11:01.777 [main] INFO  Utils                          - [TestNG] Running:
+  C:\Users\2480136\IdeaProjects\District\src\test\resources\testng.xml
+
+2026-05-07 23:11:01.793 [main] INFO  ConfigReader                   - config.properties loaded.
+2026-05-07 23:11:01.809 [main] INFO  SuiteListener                  - Suite started: District Automation Suite
+2026-05-07 23:11:47.752 [main] INFO  HomePage                       - City 'Goa' selected.
+2026-05-07 23:11:47.754 [main] INFO  BaseTestNG                     - Browser 'chrome' ready — city selected.
+2026-05-07 23:11:55.390 [main] INFO  ExtentReportManager            - Extent report will be saved → test-output/reports/District_Automation_Suite_ExtentReport.html
+2026-05-07 23:12:18.181 [main] INFO  SportsPage                     - Sports filter applied.
+2026-05-07 23:12:19.033 [main] INFO  ScreenshotUtil                 - Screenshot saved: test-output\screenshots\Run_20260507_231218\FilterAppliedSS_231218.png
+2026-05-07 23:13:03.678 [main] INFO  SportsPage                     - Events scraped this pass: 1
+2026-05-07 23:13:04.193 [main] INFO  SportsPage                     - Price buckets found: 1
+2026-05-07 23:13:04.368 [main] INFO  ScreenshotUtil                 - Screenshot saved: test-output\screenshots\Run_20260507_231218\SportsResultSS_231304.png
+2026-05-07 23:13:09.725 [main] INFO  ExcelReporter                  - Sheet 'Sports Events' written (1 events).
+2026-05-07 23:13:09.738 [main] INFO  SportsEventsTest               - Sports events:
+
+Event Name                                       | Venue                            | Price
+----------------------------------------------------------------------------------------------------
+ISL 2025-26: FC Goa vs Mohun Bagan SG            | Pandit Jawaharlal Nehru Stadium, Goa | ₹149 onwards
+----------------------------------------------------------------------------------------------------
+Total: 1 event(s)
+2026-05-07 23:13:10.041 [main] INFO  ScreenshotUtil                 - Screenshot saved: test-output\screenshots\Run_20260507_231218\fetchWeekendSportsEventsSortedByPrice_PassSS_231309.png
+2026-05-07 23:13:10.388 [main] INFO  TestListenerNG                 - ✔ TEST PASSED  : fetchWeekendSportsEventsSortedByPrice
+2026-05-07 23:13:15.074 [main] INFO  ScreenshotUtil                 - Screenshot saved: test-output\screenshots\Run_20260507_231218\LanguageFilterSS_231314.png
+2026-05-07 23:13:15.604 [main] INFO  MoviesPage                     - Languages collected (3): [English, Hindi, Marathi]
+2026-05-07 23:13:16.434 [main] INFO  ExcelReporter                  - Sheet 'Movie Languages' written (3 languages).
+2026-05-07 23:13:16.444 [main] INFO  MovieLanguagesTest             - Languages (3): [English, Hindi, Marathi]
+2026-05-07 23:13:17.116 [main] INFO  ScreenshotUtil                 - Screenshot saved: test-output\screenshots\Run_20260507_231218\extractAndDisplayMovieLanguages_PassSS_231316.png
+2026-05-07 23:13:17.739 [main] INFO  TestListenerNG                 - ✔ TEST PASSED  : extractAndDisplayMovieLanguages
+2026-05-07 23:13:24.905 [main] INFO  CucumberHooks                  - SCENARIO STARTED: TC-03 – Sign In with invalid mobile number shows a validation error
+2026-05-07 23:13:39.141 [main] INFO  LoginPage                      - Sign-in button clicked.
+2026-05-07 23:13:40.780 [main] INFO  LoginPage                      - Mobile sign-in modal visible.
+2026-05-07 23:13:40.780 [main] INFO  MobileSignInSteps              - Mobile sign-in modal confirmed.
+2026-05-07 23:13:40.968 [main] INFO  LoginPage                      - Mobile sign-in modal visible.
+2026-05-07 23:13:43.141 [main] INFO  LoginPage                      - Mobile number entered: 123456789012
+2026-05-07 23:13:45.766 [main] INFO  LoginPage                      - Continue clicked.
+2026-05-07 23:13:46.157 [main] INFO  LoginPage                      - Validation error: "Please enter a valid mobile number."
+2026-05-07 23:13:46.157 [main] INFO  MobileSignInSteps              - [TC-03] Validation error: "Please enter a valid mobile number."
+2026-05-07 23:13:46.329 [main] INFO  ExcelReporter                  - Sheet 'Sign-In Validation' written (status: PASS).
+2026-05-07 23:13:49.038 [main] INFO  ScreenshotUtil                 - Screenshot saved: test-output\screenshots\Run_20260507_231218\TC_03_Sign_In_with_invalid_mobile_number_shows_a_validation_error_PASS_231347.png
+2026-05-07 23:13:49.041 [main] INFO  CucumberHooks                  - SCENARIO PASSED: TC-03 – Sign In with invalid mobile number shows a validation error
+2026-05-07 23:13:56.697 [main] INFO  DriverFactory                  - Browser closed.
+2026-05-07 23:13:57.038 [main] INFO  ExcelReporter                  - Excel saved → test-output/reports/TestResults.xlsx
+2026-05-07 23:13:57.865 [main] INFO  SuiteListener                  - Suite finished: District Automation Suite. Reports saved.
